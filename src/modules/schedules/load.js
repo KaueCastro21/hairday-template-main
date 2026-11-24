@@ -1,6 +1,12 @@
-import { hoursLoad } from "../form/hours-load"; 
+import { hoursLoad } from "../form/hours-load";
+
+const selectedDate = document.getElementById("date") 
 export function schedulesDay(){
-  //Busca os agendamentos. 
+  //Obtem a data do input.
+  const date = selectedDate.value
+
+  //Renderiza as horas disponiveis.
+  hoursLoad({date})
   
-  //Oa horarios disponiveis.
+  
 }
