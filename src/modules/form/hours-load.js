@@ -6,6 +6,8 @@ import { hoursClick } from "./hour-click"
 const hours = document.getElementById("hours")
 
 export function hoursLoad({date}){
+  //Limpa a lista de horarios.
+  hours.innerHtml = ""
   const opening = openingHours.map((hour) => {
     //Recupera  somente a hora.
     const [scheduleHour] = hour.split(":")

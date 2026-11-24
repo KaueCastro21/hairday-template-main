@@ -11,3 +11,4 @@ import "./styles/schedule.css";
 //Js
 import "./modules/form/submit"
 import "./modules/page-load"
+import "./modules/form/date-change"
