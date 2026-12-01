@@ -6,7 +6,7 @@ export function hoursClick() {
         available.addEventListener("click",(selected) => {
             //Remove a classe hour-selected de todas as li nao selecionada.
            hours.forEach((hour) => {
-             hours.classList.remove  ("hour-selected")
+             hour.classList.remove  ("hour-selected")
            }) 
 
      
